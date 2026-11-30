@@ -44,9 +44,7 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": [
-      "~/vault"
-    ]
+    "additionalDirectories": ["~/vault"]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -302,7 +300,8 @@
     "understand-anything@understand-anything": true,
     "tokeneconomizer@tokeneconomizer": true,
     "barrydobson-skills@barrydobson": true,
-    "mattpocock-skills@mattpocock": true
+    "mattpocock-skills@mattpocock": true,
+    "slack@slack": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -353,6 +352,13 @@
         "repo": "mattpocock/skills"
       },
       "autoUpdate": true
+    },
+    "slack": {
+      "source": {
+        "source": "github",
+        "repo": "slackapi/slack-skills-plugin"
+      },
+      "autoUpdate": true
     }
   },
   "feedbackDrafts": "off",
@@ -375,8 +381,6 @@
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": [
-      "$defaults"
-    ]
+    "allow": ["$defaults"]
   }
 }
