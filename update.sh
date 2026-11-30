@@ -69,8 +69,6 @@ main() {
   step codex Codex codex update
   step codex "Codex marketplaces" codex plugin marketplace upgrade
   step herdr-core herdr-core herdr-core update
-  # The installer upgrades an existing install
-  step tvly "Tavily CLI" sh -c 'curl -fsSL https://cli.tavily.com/install.sh | bash'
 
   step zsh "Zinit plugins" zsh -ic 'zinit self-update && zinit update --all --quiet'
   step tmux "tmux plugins" "${HOME}/.config/tmux/plugins/tpm/bin/update_plugins" all

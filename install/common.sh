@@ -125,18 +125,6 @@ install_tpm() {
     fi
 }
 
-# Install Tavily CLI
-install_tavily_cli() {
-    print_status "Installing Tavily CLI..."
-    if command -v tvly >/dev/null 2>&1; then
-        print_status "Tavily CLI is already installed"
-        return
-    fi
-
-    curl -fsSL https://cli.tavily.com/install.sh | bash
-    print_success "Tavily CLI installed"
-}
-
 # Agent CLIs from their vendor installers, all into ~/.local/bin, the same way on both.
 install_claude_code() {
     if command -v claude >/dev/null 2>&1; then
