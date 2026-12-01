@@ -3,7 +3,8 @@
   "cleanupPeriodDays": 665,
   "env": {
     "DISABLE_ERROR_REPORTING": "1",
-    "ENABLE_CLAUDEAI_MCP_SERVERS": "false"
+    "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
+    "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS": "1"
   },
   "includeCoAuthoredBy": true,
   "permissions": {
@@ -44,7 +45,9 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": ["~/vault"]
+    "additionalDirectories": [
+      "~/vault"
+    ]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -301,7 +304,8 @@
     "tokeneconomizer@tokeneconomizer": true,
     "barrydobson-skills@barrydobson": true,
     "mattpocock-skills@mattpocock": true,
-    "slack@slack": true
+    "slack@slack": true,
+    "fast-jev-compaction@fast-jev-compaction": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -359,6 +363,12 @@
         "repo": "slackapi/slack-skills-plugin"
       },
       "autoUpdate": true
+    },
+    "fast-jev-compaction": {
+      "source": {
+        "source": "github",
+        "repo": "tamaratran/fast-jev-compaction"
+      }
     }
   },
   "feedbackDrafts": "off",
@@ -381,6 +391,22 @@
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": ["$defaults"]
+    "allow": [
+      "$defaults"
+    ]
+  },
+  "pluginConfigs": {
+    "fast-jev-compaction@fast-jev-compaction": {
+      "options": {
+        "keepThreshold": 0.5,
+        "preserveRecentMessages": 6,
+        "compactAtPercent": 60,
+        "minReductionRatio": 0.25,
+        "maxStateTokens": 25000,
+        "maxRequestTokens": 30000,
+        "truncateHeadChars": 300,
+        "model": "jev-latest"
+      }
+    }
   }
 }
