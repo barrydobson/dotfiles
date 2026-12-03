@@ -286,7 +286,7 @@
   "workflowKeywordTriggerEnabled": false,
   "statusLine": {
     "type": "command",
-    "command": "ccstatusline",
+    "command": "~/.claude/hooks/statusline-usage.mjs",
     "padding": 0
   },
   "enabledPlugins": {
