@@ -45,9 +45,7 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": [
-      "~/vault"
-    ]
+    "additionalDirectories": ["~/vault"]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -305,7 +303,7 @@
     "barrydobson-skills@barrydobson": true,
     "mattpocock-skills@mattpocock": true,
     "slack@slack": true,
-    "fast-jev-compaction@fast-jev-compaction": true
+    "infra-skills@infra-skills": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -363,17 +361,12 @@
         "repo": "slackapi/slack-skills-plugin"
       },
       "autoUpdate": true
-    },
-    "fast-jev-compaction": {
-      "source": {
-        "source": "github",
-        "repo": "tamaratran/fast-jev-compaction"
-      }
     }
   },
   "feedbackDrafts": "off",
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",
+  "pluginConfigs": {},
   "autoUpdatesChannel": "latest",
   "plansDirectory": ".claude/plans",
   "tui": "fullscreen",
@@ -391,22 +384,6 @@
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": [
-      "$defaults"
-    ]
-  },
-  "pluginConfigs": {
-    "fast-jev-compaction@fast-jev-compaction": {
-      "options": {
-        "keepThreshold": 0.5,
-        "preserveRecentMessages": 6,
-        "compactAtPercent": 60,
-        "minReductionRatio": 0.25,
-        "maxStateTokens": 25000,
-        "maxRequestTokens": 30000,
-        "truncateHeadChars": 300,
-        "model": "jev-latest"
-      }
-    }
+    "allow": ["$defaults"]
   }
 }
