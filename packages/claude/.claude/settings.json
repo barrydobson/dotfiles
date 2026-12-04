@@ -45,7 +45,9 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": ["~/vault"]
+    "additionalDirectories": [
+      "~/vault"
+    ]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -183,6 +185,9 @@
       }
     ]
   },
+  "worktree": {
+    "baseRef": "fresh"
+  },
   "disableAgentView": false,
   "enableArtifact": false,
   "enableWorkflows": false,
@@ -267,9 +272,21 @@
     }
   },
   "feedbackDrafts": "off",
+  "clawdFileProgressEnabled": true,
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",
-  "pluginConfigs": {},
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": 600000
+    }
+  },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": true
+      }
+    }
+  },
   "autoUpdatesChannel": "latest",
   "plansDirectory": ".claude/plans",
   "tui": "fullscreen",
@@ -282,11 +299,15 @@
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
   "theme": "custom:voltaic-dark",
+  "editorMode": "normal",
+  "switchModelsOnFlag": true,
   "teammateMode": "in-process",
   "remoteControlAtStartup": false,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": ["$defaults"]
+    "allow": [
+      "$defaults"
+    ]
   }
 }
