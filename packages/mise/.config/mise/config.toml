@@ -1,7 +1,7 @@
 [settings]
 activate_aggressive = true # mise shims win over other PATH entries
-# Orca types the agent command into a new shell; a trust prompt there eats its first characters.
-trusted_config_paths = ["~/_git", "~/orca/workspaces"]
+# Agents type commands into new shells; a trust prompt there eats their first characters.
+trusted_config_paths = ["~/_git"]
 
 [settings.github]
 credential_command = 'gh auth token'
