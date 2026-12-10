@@ -248,13 +248,6 @@ setup_linux_git_signing() {
   print_success "Git signing key created: ${key}.pub"
 }
 
-# gh setup-git would write to the stowed ~/.config/git/config, so set the helper locally
-setup_linux_git_credentials() {
-  local local_config="${HOME}/.config/git/.gitconfig-local"
-  git config --file "${local_config}" 'credential.https://github.com.helper' '!gh auth git-credential'
-  git config --file "${local_config}" 'credential.https://gist.github.com.helper' '!gh auth git-credential'
-}
-
 # After the agent CLIs and mise: the unit freezes PATH when it is installed.
 setup_orca_service() {
   if ! command -v orca-ide >/dev/null 2>&1; then
@@ -356,7 +349,6 @@ main() {
 
   if [[ "${os}" == "debian" ]]; then
     setup_linux_git_signing
-    setup_linux_git_credentials
     setup_orca_service
     print_linux_checklist
   fi

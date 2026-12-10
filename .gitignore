@@ -42,6 +42,7 @@ packages/codex/.codex/AGENTS.md
 # Private skills: never commit them to this public repo
 packages/claude/.claude/skills/tote-tooling-access
 packages/claude/.claude/skills/nice-slack-message
+packages/claude/.claude/skills/pro-talk
 
 # Local design specs; may hold employer detail
 docs/specs/
