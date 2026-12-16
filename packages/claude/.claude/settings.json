@@ -94,6 +94,16 @@
         ]
       },
       {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$HOME/.claude/hooks/hc-labels.sh\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
         "matcher": "*",
         "hooks": []
       }
@@ -111,7 +121,13 @@
     ],
     "UserPromptSubmit": [
       {
-        "hooks": []
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$HOME/.claude/hooks/hc-labels.sh\"",
+            "timeout": 5
+          }
+        ]
       }
     ],
     "Stop": [
