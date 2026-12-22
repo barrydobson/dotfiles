@@ -1,10 +1,11 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "cleanupPeriodDays": 965,
+  "cleanupPeriodDays": 9999,
   "env": {
     "DISABLE_ERROR_REPORTING": "1",
     "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
-    "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS": "1"
+    "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS": "1",
+    "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1"
   },
   "includeCoAuthoredBy": true,
   "permissions": {
@@ -45,9 +46,7 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": [
-      "~/vault"
-    ]
+    "additionalDirectories": ["~/vault"]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -129,83 +128,12 @@
           }
         ]
       }
-    ],
-    "Stop": [
-      {
-        "hooks": []
-      }
-    ],
-    "StopFailure": [
-      {
-        "hooks": []
-      }
-    ],
-    "SubagentStart": [
-      {
-        "hooks": []
-      }
-    ],
-    "SubagentStop": [
-      {
-        "hooks": []
-      }
-    ],
-    "TeammateIdle": [
-      {
-        "hooks": []
-      }
-    ],
-    "PreToolUse": [
-      {
-        "matcher": "*",
-        "hooks": []
-      }
-    ],
-    "PostToolUseFailure": [
-      {
-        "matcher": "*",
-        "hooks": []
-      }
-    ],
-    "PermissionRequest": [
-      {
-        "matcher": "*",
-        "hooks": []
-      }
-    ],
-    "PostCompact": [
-      {
-        "hooks": []
-      }
-    ],
-    "Elicitation": [
-      {
-        "matcher": "*",
-        "hooks": []
-      }
-    ],
-    "ElicitationResult": [
-      {
-        "matcher": "*",
-        "hooks": []
-      }
-    ],
-    "SessionEnd": [
-      {
-        "hooks": []
-      }
-    ],
-    "PostToolBatch": [
-      {
-        "hooks": []
-      }
     ]
   },
   "worktree": {
     "baseRef": "fresh"
   },
   "disableAgentView": false,
-  "enableArtifact": false,
   "enableWorkflows": false,
   "workflowKeywordTriggerEnabled": false,
   "statusLine": {
@@ -227,7 +155,8 @@
     "barrydobson-skills@barrydobson": true,
     "mattpocock-skills@mattpocock": true,
     "slack@slack": true,
-    "infra-skills@infra-skills": true
+    "infra-skills@infra-skills": true,
+    "circleci@circleci-public-skills": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -285,6 +214,12 @@
         "repo": "slackapi/slack-skills-plugin"
       },
       "autoUpdate": true
+    },
+    "circleci-public-skills": {
+      "source": {
+        "source": "github",
+        "repo": "CircleCI-Public/skills"
+      }
     }
   },
   "feedbackDrafts": "off",
@@ -292,8 +227,8 @@
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",
   "modelSettings": {
-    "claude-opus-5-5": {
-      "autoCompactWindow": 600000
+    "claude-opus-5-6": {
+      "autoCompactWindow": 700000
     }
   },
   "pluginConfigs": {
@@ -322,8 +257,6 @@
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": [
-      "$defaults"
-    ]
+    "allow": ["$defaults"]
   }
 }
