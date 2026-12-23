@@ -46,7 +46,9 @@
       "Edit(~/.ssh/**)"
     ],
     "defaultMode": "auto",
-    "additionalDirectories": ["~/vault"]
+    "additionalDirectories": [
+      "~/vault"
+    ]
   },
   "enableAllProjectMcpServers": false,
   "disabledMcpjsonServers": [],
@@ -156,7 +158,8 @@
     "mattpocock-skills@mattpocock": true,
     "slack@slack": true,
     "infra-skills@infra-skills": true,
-    "circleci@circleci-public-skills": true
+    "circleci@circleci-public-skills": true,
+    "databricks@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -257,6 +260,8 @@
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
   "autoMode": {
-    "allow": ["$defaults"]
+    "allow": [
+      "$defaults"
+    ]
   }
 }
