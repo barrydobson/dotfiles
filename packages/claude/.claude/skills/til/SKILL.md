@@ -138,7 +138,7 @@ Append a line with `mcp__vault__edit_file`, matching the format already used in 
 
 **The other angle** - if step 3 made you choose between two systems, add a `## Related` line on the article for the one you didn't file it under, pointing at the new note. Obsidian's backlinks panel shows the connection either way, but only a real link puts it in the graph and in front of someone who is reading that article rather than hunting for this one. Skip it when there's no obvious counterpart article.
 
-**Master index** - `~/vault/wiki/_master-index.md`. It no longer carries article counts; those come from embedded Base views that query the articles directly, so they cannot drift. Only touch it when you add a whole new topic, and then add a line under the right callout group.
+**Master index** - `~/vault/wiki/_master-index.md`. Edit it only when you add a whole new topic: add a line under the right callout group. Article counts come from embedded Base views, so never write one by hand.
 
 **If no topic fits**, create the folder, a topic index tagged `[index, <tag>]`, and a new master index line. Rare - try hard to fit an existing topic first, because a wiki of one-article topics is just a folder of files.
 
