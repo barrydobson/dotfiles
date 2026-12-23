@@ -11,7 +11,7 @@ These apply to documentation, code comments, commit and PR messages, and replies
 - Write plain language (ISO 24495-1): short, complete sentences, one idea each, terms defined on first use. Match length to the task.
 - No filler, tangents or editorialising. State a fact once; do not restate it for effect.
 - When reporting your own mistake, give the cause and the fix in one sentence each; no apology, no framing ("the mistake was mine"), no post-mortem.
-- Never use em dashes or cataphoric teasers such as "Here's the thing" or "But there's a catch".
+- Punctuate with full stops, commas, colons or brackets instead of em dashes. State each point directly rather than announcing it first.
 - Never name a person, including me, in tickets, comments, briefs or PR bodies. Describe the role ("a human", "the platform team"). Assignment belongs in the assignee field.
 
 ## How to talk to me
@@ -54,9 +54,9 @@ Turn each task into a verifiable goal: "fix the bug" becomes "write a failing te
 
 When building features, build a tiny end-to-end slice through every layer first, get feedback, then expand.
 
-## High-risk changes (migrations, auth, refactors, breaking)
+## High-risk changes (migrations, auth, breaking)
 
-Research first, no code. State the plan - what changes, risks, rollback - and get sign-off before implementing.
+Before a data or infrastructure migration, a change to authentication or authorisation, or a breaking change to a contract others use, research first and write no code. State the plan - what changes, risks, rollback - and get sign-off, because these are hard to undo or affect other people. Sign-off covers only the changes named in the plan. A refactor that keeps behaviour and contracts the same can proceed.
 
 ## Detailed rules
 
