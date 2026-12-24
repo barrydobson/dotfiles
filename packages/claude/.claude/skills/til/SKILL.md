@@ -7,7 +7,7 @@ description: Captures a hard-won, transferable lesson from the current session a
 
 Capture one hard-won lesson, right after you learn it, as one wiki article.
 
-Friction is the enemy. A lesson learned at 16:00 is worth writing at 16:01 and worthless by Friday, because by then the specific error string, the wrong turn you took, and the reason the obvious fix didn't work have all evaporated. So this skill is deliberately fast: gather, write one file, update two indexes, log, report. No research phase, no web lookups, no clarifying interview unless the lesson is genuinely too thin to be useful.
+Friction is the enemy. A lesson learned at 16:00 is worth writing at 16:01 and worthless by Friday, because by then the specific error string, the wrong turn you took, and the reason the obvious fix didn't work have all evaporated. So this skill is deliberately fast: gather, write one file, update the topic index, log, report. No research phase, no web lookups, no clarifying interview unless the lesson is genuinely too thin to be useful.
 
 ## Where this runs, and where it writes
 
@@ -122,7 +122,7 @@ Notes on the template:
 - **`source: internal` is the default, and it's in the template for a reason.** Most TILs are primary - you lived it, there is no source. Replace `internal` only where a real URL genuinely applies: the GitHub issue, the PR, the doc page that was wrong, the Stack Overflow answer that finally helped. Never invent one. A fabricated source is worse than no source because it sends future-you chasing a dead link. The field is never omitted either, because every wiki article needs one for the `Knowledge Base.base` Source column to render. See `~/vault/wiki/CLAUDE.md`.
 - **`updated:` is only for articles you extend**, and it goes directly below `created:`. New articles don't carry it.
 - Drop any section that would be empty. A three-line TIL that's all signal beats a padded one.
-- Use `[[wikilinks]]` for anything that is or could be another vault note - this is what makes the graph work.
+- Use `[[wikilinks]]` for any existing vault note this article relates to - this is what makes the graph work.
 
 ## 4. Update the indexes
 

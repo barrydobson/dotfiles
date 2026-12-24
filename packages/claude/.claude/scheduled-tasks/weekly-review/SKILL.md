@@ -16,7 +16,7 @@ The point of this run is **promotion**. The review prose is secondary. Nothing e
 1. Read every `Worklog/YYYY-MM/` note for the week that just ended.
 2. Fetch the active projects in Notion, and scan `Systems/` for repos that came up more than once.
 3. Write `Worklog/YYYY-MM/YYYY-MM-DD Weekly Review.md`, dated the Monday of the week reviewed, following `Templates/Weekly Review.md`.
-4. Promote, per the table below. This is the step that has to happen.
+4. Promote, per the Promotion section below. This is the step that has to happen.
 5. If you edited any `Systems/` note, invoke the `systems-memory-check` skill with those note names, so each repo's own Claude Code memory agrees with its note.
 6. Report what was promoted and where, what the memory check changed, and anything left open.
 
@@ -45,9 +45,9 @@ Read the week's briefings anyway, for one question only: does any story change a
 
 Stay inside the briefings. The synthesis names what was reported, not what you think happened.
 
-Work through every unresolved `> [!question] Worth a /til?` callout in that week's notes. Each one is either promoted or explicitly dismissed with a reason. That backlog reached three months once before.
+Work through every unresolved `> [!question] Worth a /til?` callout in that week's notes. Each one is either promoted or explicitly dismissed with a reason.
 
-**Never change a project's `status:` unless the week's notes say the project finished.** A status is a claim about the world, and the Notion Active view filters on it, so a wrong value hides live work. If a project looks done but the notes do not say so, write that in the review and leave the Status property alone.
+**Never change a project's Notion Status property unless the week's notes say the project finished.** A status is a claim about the world, and the Notion Active view filters on it, so a wrong value hides live work. If a project looks done but the notes do not say so, write that in the review and leave the Status property alone.
 
 **Only link to notes that exist, by bare note name.** A partial path such as `[[security/Security]]` does not resolve. Link a project or briefing with a markdown link to its Notion URL. Everything else gets backticks. See Rule 1 in the root `CLAUDE.md`.
 

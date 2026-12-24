@@ -5,7 +5,7 @@ description: Audit the knowledge base, apply the mechanical fixes, and close the
 
 /audit --fix
 
-`--fix` matters. A report-only run re-reports the same broken links every week and applies none of them. That is how 74 dead links survived five months of weekly audits.
+`--fix` matters. A report-only run re-reports the same broken links every week and applies none of them.
 
 Follow the skill in order and **write the report last**. The report has to record what this run changed, not only what it found. A report written before the fixing lists gaps that the same run went on to close, and the next run's recurrence check then reads that report and calls them open again.
 
