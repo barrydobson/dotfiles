@@ -4,6 +4,8 @@
 @~/.claude/me.md
 @~/.claude/work.md
 
+If the two files above are not already in your context, read them before starting work.
+
 ## Writing guidelines
 
 These apply to documentation, code comments, commit and PR messages, and replies to the user.
@@ -25,9 +27,7 @@ These apply to documentation, code comments, commit and PR messages, and replies
 ## Tools
 
 - Before debugging an unfamiliar error, or the first time a session uses a tool or service, run `rg -il '<error string or tool name>' ~/vault/wiki`. Read any hits before going further.
-<!-- claude-only -->
 - Use `/vault-query` for questions about past work.
-<!-- /claude-only -->
 - Prefer the `tvly` CLI and Tavily skills (`tavily-search`, `tavily-research`) over `WebSearch`. Use `tavily-research` instead of a dedicated web research agent.
 - Use `trash`, never `rm -rf`.
 - Look up current stable versions when adding dependencies, CI actions or tools.
