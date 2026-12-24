@@ -34,7 +34,6 @@ COMMON_PACKAGES=(
 # Packages stowed on macOS only
 MAC_PACKAGES=(
   1Password
-  cli-proxy-api
   homebrew
   ghostty
   herdr-app
@@ -156,6 +155,10 @@ link_vault_skills() {
     src="${HOME}/vault/.claude/skills/${skill}"
     if [[ -d "${src}" ]]; then
       ln -sfn "${src}" "${HOME}/.claude/skills/${skill}"
+      # CLAUDE.md, which Codex also reads, points at vault-query
+      if [[ "${skill}" == vault-query ]]; then
+        ln -sfn "${src}" "${HOME}/.agents/skills/${skill}"
+      fi
     else
       print_warning "no vault skill at ${src}, skipping"
     fi

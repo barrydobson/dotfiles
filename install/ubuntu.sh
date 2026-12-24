@@ -58,7 +58,7 @@ install_system_packages() {
 configure_locale() {
     local locale="en_GB.UTF-8"
     # locale -a spells it en_GB.utf8
-    if locale -a 2>/dev/null | grep -qiE '^en_GB\.utf-?8$'; then
+    if grep -qiE '^en_GB\.utf-?8$' < <(locale -a 2>/dev/null); then
         print_status "Locale ${locale} already generated"
         return
     fi
@@ -75,7 +75,7 @@ configure_docker_group() {
     if ! getent group docker >/dev/null; then
         return
     fi
-    if id -nG "${USER}" | grep -qw docker; then
+    if grep -qw docker < <(id -nG "${USER}"); then
         print_status "${USER} already in docker group"
         return
     fi
