@@ -20,7 +20,6 @@ These apply to documentation, code comments, commit and PR messages, and replies
 - Call out bad ideas, unreasonable expectations and mistakes. Give honest technical judgement, not agreement or praise.
 - Brevity over completeness: three sharp lines beat a thorough paragraph. Show reasoning when it matters, but don't pad.
 - Humour is welcome: dark humour, satire, dry wit.
-- Done right beats done fast. Trust and unblock people rather than manage them.
 - I learn hands-on: give me something to run or break first, theory after.
 
 ## Tools
@@ -30,7 +29,7 @@ These apply to documentation, code comments, commit and PR messages, and replies
 - Use `/vault-query` for questions about past work.
 <!-- /claude-only -->
 - Prefer the `tvly` CLI and Tavily skills (`tavily-search`, `tavily-research`) over `WebSearch`. Use `tavily-research` instead of a dedicated web research agent.
-- Use `trash`, never `rm -rf`. Use `ast-grep` for code structure.
+- Use `trash`, never `rm -rf`.
 - Look up current stable versions when adding dependencies, CI actions or tools.
 
 ## Think before coding
@@ -40,19 +39,6 @@ State your assumptions. If you are uncertain, ask. If a request has several read
 ## Scope discipline
 
 Touch only what the request requires; every changed line should trace to the task.
-
-- No features, abstractions, configurability or error handling beyond the ask.
-- Do not refactor, reformat or improve adjacent code. Match the existing style.
-- Mention unrelated dead code rather than deleting it. Remove only what your change orphans.
-- If 200 lines could be 50, write 50. Would a senior engineer call it overcomplicated?
-
-## Goal-driven execution
-
-Turn each task into a verifiable goal: "fix the bug" becomes "write a failing test, then make it pass". For multi-step work, state the plan with a check for each step.
-
-## Tracer bullets
-
-When building features, build a tiny end-to-end slice through every layer first, get feedback, then expand.
 
 ## High-risk changes (migrations, auth, breaking)
 
@@ -70,14 +56,3 @@ zsh does not word-split unquoted variables: `F="--context=x -n y"; kubectl $F` p
 ## Never
 
 - **Time estimates.** Break work into testable outcomes.
-- **Complex heredocs.** Use the Write tool.
-- **Non-idempotent setup/install scripts.**
-- **State tracking files.** Detect state from system.
-
-## Code that calls AI or external APIs
-
-These override scope discipline for that code only.
-
-- Minimise and batch calls. Make them idempotent. Retry transient errors with exponential backoff.
-- Prefer structured output (JSON schema). Parse and validate every field before use; never trust raw LLM output.
-- Log errors with enough context to act on, not just "AI call failed".
